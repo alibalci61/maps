@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_fe2d1e46330c8578802a20dcff7fe3b4 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+</head>
+<body>
+    
+    
+     <div style="position: fixed; 
+                 bottom: 10px; left: 10px; width: 95%; 
+                 font-size: 14px; background-color: rgba(255, 255, 255, 0.7); 
+                 padding: 5px; border-radius: 5px; z-index: 9999;">
+         Kaynak: Osman Emir, Miraç Tosun, Yasin Topaloğlu, İsmail Köse, 'Bayburt’tan Trabzon’a: Fatih Sultan Mehmed’in Trabzon Sefer Güzergâhı', Belleten, Cilt 89, Sayı 315, 2025.
+     </div>
+     
+    
+            <div class="folium-map" id="map_fe2d1e46330c8578802a20dcff7fe3b4" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_fe2d1e46330c8578802a20dcff7fe3b4 = L.map(
+                "map_fe2d1e46330c8578802a20dcff7fe3b4",
+                {
+                    center: [40.55, 39.9],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 9,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_c3f6ea91aea48ffecafa6ddac423ba25 = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_fe2d1e46330c8578802a20dcff7fe3b4);
+        
+    
+            var poly_line_bd1a85b69e822dcf6cb15ffcd7c63b15 = L.polyline(
+                [[40.19171, 40.10841], [40.1932, 40.1034], [40.2653, 40.023], [40.2932, 40.0624], [40.3051, 40.0533], [40.3048, 40.0426], [40.3114, 40.0255], [40.3053, 40.0151], [40.4956, 39.9452], [40.4961, 39.9457], [40.3736, 39.46], [40.6636, 39.7428], [40.7296, 39.7695], [40.7425, 39.7278], [40.85, 39.65], [41.0, 39.7167]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.85, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_fe2d1e46330c8578802a20dcff7fe3b4);
+        
+    
+            var marker_d6b34900d47569c26cf3967e1c715081 = L.marker(
+                [40.19171, 40.10841],
+                {}
+            ).addTo(map_fe2d1e46330c8578802a20dcff7fe3b4);
+        
+    
+        var popup_3457b9d3258f7d7d5ee10c4d0936b10d = L.popup({"maxWidth": 350});
+
+        
+            var html_44659cce0b13b6f30c2f959b6807bad5 = $(`<div id="html_44659cce0b13b6f30c2f959b6807bad5" style="width: 100.0%; height: 100.0%;"><b>Taşkesenler Höyük (Bayburt)</b></div>`)[0];
+            popup_3457b9d3258f7d7d5ee10c4d0936b10d.setContent(html_44659cce0b13b6f30c2f959b6807bad5);
+        
+
+        marker_d6b34900d47569c26cf3967e1c715081.bindPopup(popup_3457b9d3258f7d7d5ee10c4d0936b10d)
+        ;
+
+        
+    
+    
+            marker_d6b34900d47569c26cf3967e1c715081.bindTooltip(
+                `<div>
+                     Taşkesenler Höyük (Bayburt)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_3ec5512de5143874fde6ed9951a78e05 = L.marker(
+                [40.1932, 40.1034],
+                {}
+            ).addTo(map_fe2d1e46330c8578802a20dcff7fe3b4);
+        
+    
+        var popup_be19321fc5a48e24b4e7dfe4ca405a4f = L.popup({"maxWidth": 350});
+
+        
+            var html_aa46b55917b5c9e8df69583ccb9470df = $(`<div id="html_aa46b55917b5c9e8df69583ccb9470df" style="width: 100.0%; height: 100.0%;"><b>Aydıntepe “Ordudüzü” mevkii</b></div>`)[0];
+            popup_be19321fc5a48e24b4e7dfe4ca405a4f.setContent(html_aa46b55917b5c9e8df69583ccb9470df);
+        
+
+        marker_3ec5512de5143874fde6ed9951a78e05.bindPopup(popup_be19321fc5a48e24b4e7dfe4ca405a4f)
+        ;
+
+        
+    
+    
+            marker_3ec5512de5143874fde6ed9951a78e05.bindTooltip(
+                `<div>
+                     Aydıntepe “Ordudüzü” mevkii
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_a5ff763a7b5662aaa47c2a66d1c53c26 = L.marker(
+                [40.2653, 40.023],
+                {}
+            ).addTo(map_fe2d1e46330c8578802a20dcff7fe3b4);
+        
+    
+        var popup_ee992cad74b3b9c52813fdd0e11efc57 = L.popup({"maxWidth": 350});
+
+        
+            var html_4c1843ca036c1ad9d642949bcdfd042f = $(`<div id="html_4c1843ca036c1ad9d642949bcdfd042f" style="width: 100.0%; height: 100.0%;"><b>Aydıntepe Yaylası</b></div>`)[0];
+            popup_ee992cad74b3b9c52813fdd0e11efc57.setContent(html_4c1843ca036c1ad9d642949bcdfd042f);
+        
+
+        marker_a5ff763a7b5662aaa47c2a66d1c53c26.bindPopup(popup_ee992cad74b3b9c52813fdd0e11efc57)
+        ;
+
+        
+    
+    
+            marker_a5ff763a7b5662aaa47c2a66d1c53c26.bindTooltip(
+                `<div>
+                     Aydıntepe Yaylası
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_bafe44383be77c51b2bb1e2fde4c47f5 = L.marker(
+                [40.2932, 40.0624],
+                {}
+            ).addTo(map_fe2d1e46330c8578802a20dcff7fe3b4);
+        
+    
+        var popup_bc55a2a5cb92d641e13fa060bd8c92d6 = L.popup({"maxWidth": 350});
+
+        
+            var html_dbc0a599720286f4b35130baf87728e2 = $(`<div id="html_dbc0a599720286f4b35130baf87728e2" style="width: 100.0%; height: 100.0%;"><b>Kemer Dağı – Han kalıntısı (8 odalı)</b></div>`)[0];
+            popup_bc55a2a5cb92d641e13fa060bd8c92d6.setContent(html_dbc0a599720286f4b35130baf87728e2);
+        
+
+        marker_bafe44383be77c51b2bb1e2fde4c47f5.bindPopup(popup_bc55a2a5cb92d641e13fa060bd8c92d6)
+        ;
+
+        
+    
+    
+            marker_bafe44383be77c51b2bb1e2fde4c47f5.bindTooltip(
+                `<div>
+                     Kemer Dağı – Han kalıntısı (8 odalı)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_e0cec1745d53e78ec0288b4bd00ef8d5 = L.marker(
+                [40.3051, 40.0533],
+                {}
+            ).addTo(map_fe2d1e46330c8578802a20dcff7fe3b4);
+        
+    
+        var popup_bb9a1b6ab325bb9767415b940633b9f6 = L.popup({"maxWidth": 350});
+
+        
+            var html_dddb0a931f48b71a13c813c378a6688e = $(`<div id="html_dddb0a931f48b71a13c813c378a6688e" style="width: 100.0%; height: 100.0%;"><b>Bandike Hanları (Boğaz Yaylası)</b></div>`)[0];
+            popup_bb9a1b6ab325bb9767415b940633b9f6.setContent(html_dddb0a931f48b71a13c813c378a6688e);
+        
+
+        marker_e0cec1745d53e78ec0288b4bd00ef8d5.bindPopup(popup_bb9a1b6ab325bb9767415b940633b9f6)
+        ;
+
+        
+    
+    
+            marker_e0cec1745d53e78ec0288b4bd00ef8d5.bindTooltip(
+                `<div>
+                     Bandike Hanları (Boğaz Yaylası)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_9197c37290a02255efd36c6b0a993176 = L.marker(
+                [40.3048, 40.0426],
+                {}
+            ).addTo(map_fe2d1e46330c8578802a20dcff7fe3b4);
+        
+    
+        var popup_ada65770f38353143f2c37bc9d950e01 = L.popup({"maxWidth": 350});
+
+        
+            var html_e6096d036460149d118a3930e24f0b8a = $(`<div id="html_e6096d036460149d118a3930e24f0b8a" style="width: 100.0%; height: 100.0%;"><b>Eski yol izleri (Bandike–Boğaz Yaylası arası)</b></div>`)[0];
+            popup_ada65770f38353143f2c37bc9d950e01.setContent(html_e6096d036460149d118a3930e24f0b8a);
+        
+
+        marker_9197c37290a02255efd36c6b0a993176.bindPopup(popup_ada65770f38353143f2c37bc9d950e01)
+        ;
+
+        
+    
+    
+            marker_9197c37290a02255efd36c6b0a993176.bindTooltip(
+                `<div>
+                     Eski yol izleri (Bandike–Boğaz Yaylası arası)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_068bb4dd7ea9a50d55b8cb4f84cf4943 = L.marker(
+                [40.3114, 40.0255],
+                {}
+            ).addTo(map_fe2d1e46330c8578802a20dcff7fe3b4);
+        
+    
+        var popup_c906ec9d261a01df72f808dc99163376 = L.popup({"maxWidth": 350});
+
+        
+            var html_9784febbe25552238d454433c9e165d0 = $(`<div id="html_9784febbe25552238d454433c9e165d0" style="width: 100.0%; height: 100.0%;"><b>Örenler Yaylası</b></div>`)[0];
+            popup_c906ec9d261a01df72f808dc99163376.setContent(html_9784febbe25552238d454433c9e165d0);
+        
+
+        marker_068bb4dd7ea9a50d55b8cb4f84cf4943.bindPopup(popup_c906ec9d261a01df72f808dc99163376)
+        ;
+
+        
+    
+    
+            marker_068bb4dd7ea9a50d55b8cb4f84cf4943.bindTooltip(
+                `<div>
+                     Örenler Yaylası
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_82594c0040840ff5c95b65edf726610b = L.marker(
+                [40.3053, 40.0151],
+                {}
+            ).addTo(map_fe2d1e46330c8578802a20dcff7fe3b4);
+        
+    
+        var popup_b57fa0a53183518a378d649d3796df2f = L.popup({"maxWidth": 350});
+
+        
+            var html_9cddbb1524257563ece6d51fad37d3c6 = $(`<div id="html_9cddbb1524257563ece6d51fad37d3c6" style="width: 100.0%; height: 100.0%;"><b>Büyük Çimen Yaylası</b></div>`)[0];
+            popup_b57fa0a53183518a378d649d3796df2f.setContent(html_9cddbb1524257563ece6d51fad37d3c6);
+        
+
+        marker_82594c0040840ff5c95b65edf726610b.bindPopup(popup_b57fa0a53183518a378d649d3796df2f)
+        ;
+
+        
+    
+    
+            marker_82594c0040840ff5c95b65edf726610b.bindTooltip(
+                `<div>
+                     Büyük Çimen Yaylası
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_52e34494fb708a324a458c34be226412 = L.marker(
+                [40.4956, 39.9452],
+                {}
+            ).addTo(map_fe2d1e46330c8578802a20dcff7fe3b4);
+        
+    
+        var popup_3a5123feecbcc47ca6a74c0d74013a8b = L.popup({"maxWidth": 350});
+
+        
+            var html_e74412ea13a9cfd5abbe36992d384104 = $(`<div id="html_e74412ea13a9cfd5abbe36992d384104" style="width: 100.0%; height: 100.0%;"><b>Balahor Yaylası</b></div>`)[0];
+            popup_3a5123feecbcc47ca6a74c0d74013a8b.setContent(html_e74412ea13a9cfd5abbe36992d384104);
+        
+
+        marker_52e34494fb708a324a458c34be226412.bindPopup(popup_3a5123feecbcc47ca6a74c0d74013a8b)
+        ;
+
+        
+    
+    
+            marker_52e34494fb708a324a458c34be226412.bindTooltip(
+                `<div>
+                     Balahor Yaylası
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_5147795e2078bd0667e63bcea7bb6a9b = L.marker(
+                [40.4961, 39.9457],
+                {}
+            ).addTo(map_fe2d1e46330c8578802a20dcff7fe3b4);
+        
+    
+        var popup_ef597d59155b1ce5337b0e959738f491 = L.popup({"maxWidth": 350});
+
+        
+            var html_a75b3b619d1fe0208d6400b1a74fe215 = $(`<div id="html_a75b3b619d1fe0208d6400b1a74fe215" style="width: 100.0%; height: 100.0%;"><b>Taşköprü Hanları</b></div>`)[0];
+            popup_ef597d59155b1ce5337b0e959738f491.setContent(html_a75b3b619d1fe0208d6400b1a74fe215);
+        
+
+        marker_5147795e2078bd0667e63bcea7bb6a9b.bindPopup(popup_ef597d59155b1ce5337b0e959738f491)
+        ;
+
+        
+    
+    
+            marker_5147795e2078bd0667e63bcea7bb6a9b.bindTooltip(
+                `<div>
+                     Taşköprü Hanları
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_89405aae4ea18dccf84ac78ec940de04 = L.marker(
+                [40.3736, 39.46],
+                {}
+            ).addTo(map_fe2d1e46330c8578802a20dcff7fe3b4);
+        
+    
+        var popup_0fdca65315e06f35d03ee3899a5acbd6 = L.popup({"maxWidth": 350});
+
+        
+            var html_64ad23f1185a3cb2da18fffa738c982c = $(`<div id="html_64ad23f1185a3cb2da18fffa738c982c" style="width: 100.0%; height: 100.0%;"><b>Bekirtepe Mil Taşı (Karakaban Geçidi civarı)</b></div>`)[0];
+            popup_0fdca65315e06f35d03ee3899a5acbd6.setContent(html_64ad23f1185a3cb2da18fffa738c982c);
+        
+
+        marker_89405aae4ea18dccf84ac78ec940de04.bindPopup(popup_0fdca65315e06f35d03ee3899a5acbd6)
+        ;
+
+        
+    
+    
+            marker_89405aae4ea18dccf84ac78ec940de04.bindTooltip(
+                `<div>
+                     Bekirtepe Mil Taşı (Karakaban Geçidi civarı)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_e0fa50329298f9d2a5cc0708bdd23d72 = L.marker(
+                [40.6636, 39.7428],
+                {}
+            ).addTo(map_fe2d1e46330c8578802a20dcff7fe3b4);
+        
+    
+        var popup_edf5f09a2ba182b05fa66d3a6da08031 = L.popup({"maxWidth": 350});
+
+        
+            var html_c7897b45d6f2c748608b25c05aebfda4 = $(`<div id="html_c7897b45d6f2c748608b25c05aebfda4" style="width: 100.0%; height: 100.0%;"><b>Kazıklı Hanları</b></div>`)[0];
+            popup_edf5f09a2ba182b05fa66d3a6da08031.setContent(html_c7897b45d6f2c748608b25c05aebfda4);
+        
+
+        marker_e0fa50329298f9d2a5cc0708bdd23d72.bindPopup(popup_edf5f09a2ba182b05fa66d3a6da08031)
+        ;
+
+        
+    
+    
+            marker_e0fa50329298f9d2a5cc0708bdd23d72.bindTooltip(
+                `<div>
+                     Kazıklı Hanları
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_4544b25032cc2341484b800e1e88462f = L.marker(
+                [40.7296, 39.7695],
+                {}
+            ).addTo(map_fe2d1e46330c8578802a20dcff7fe3b4);
+        
+    
+        var popup_f5abfe7a05957b5610235c29e1fff5ca = L.popup({"maxWidth": 350});
+
+        
+            var html_2909159b1ffb2bdb7fc861184606ade9 = $(`<div id="html_2909159b1ffb2bdb7fc861184606ade9" style="width: 100.0%; height: 100.0%;"><b>Gümüşki Hanları</b></div>`)[0];
+            popup_f5abfe7a05957b5610235c29e1fff5ca.setContent(html_2909159b1ffb2bdb7fc861184606ade9);
+        
+
+        marker_4544b25032cc2341484b800e1e88462f.bindPopup(popup_f5abfe7a05957b5610235c29e1fff5ca)
+        ;
+
+        
+    
+    
+            marker_4544b25032cc2341484b800e1e88462f.bindTooltip(
+                `<div>
+                     Gümüşki Hanları
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_8e5393a46a6880dea7e4a714a924ae1c = L.marker(
+                [40.7425, 39.7278],
+                {}
+            ).addTo(map_fe2d1e46330c8578802a20dcff7fe3b4);
+        
+    
+        var popup_31d20df61a7019038317afac49b1f05f = L.popup({"maxWidth": 350});
+
+        
+            var html_8f97deec321583584f119439f7c714bc = $(`<div id="html_8f97deec321583584f119439f7c714bc" style="width: 100.0%; height: 100.0%;"><b>Ambarlı Yaylası</b></div>`)[0];
+            popup_31d20df61a7019038317afac49b1f05f.setContent(html_8f97deec321583584f119439f7c714bc);
+        
+
+        marker_8e5393a46a6880dea7e4a714a924ae1c.bindPopup(popup_31d20df61a7019038317afac49b1f05f)
+        ;
+
+        
+    
+    
+            marker_8e5393a46a6880dea7e4a714a924ae1c.bindTooltip(
+                `<div>
+                     Ambarlı Yaylası
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_f17355d403bb08204a68504ea1e01ae7 = L.marker(
+                [40.85, 39.65],
+                {}
+            ).addTo(map_fe2d1e46330c8578802a20dcff7fe3b4);
+        
+    
+        var popup_7889084228fc88bd81a282c33b0ec226 = L.popup({"maxWidth": 350});
+
+        
+            var html_93308efc6d8daf19d994f6340fcd8016 = $(`<div id="html_93308efc6d8daf19d994f6340fcd8016" style="width: 100.0%; height: 100.0%;"><b>Esiroğlu (Galyan Vadisi çıkışı) — yaklaşık konum</b></div>`)[0];
+            popup_7889084228fc88bd81a282c33b0ec226.setContent(html_93308efc6d8daf19d994f6340fcd8016);
+        
+
+        marker_f17355d403bb08204a68504ea1e01ae7.bindPopup(popup_7889084228fc88bd81a282c33b0ec226)
+        ;
+
+        
+    
+    
+            marker_f17355d403bb08204a68504ea1e01ae7.bindTooltip(
+                `<div>
+                     Esiroğlu (Galyan Vadisi çıkışı) — yaklaşık konum
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_3304c67afb88e8fc18aacc710656cdc1 = L.marker(
+                [41.0, 39.7167],
+                {}
+            ).addTo(map_fe2d1e46330c8578802a20dcff7fe3b4);
+        
+    
+        var popup_9f073be08a323c446a9d6a82e6da6114 = L.popup({"maxWidth": 350});
+
+        
+            var html_01493b09806954180a6ef372d5d0b6ab = $(`<div id="html_01493b09806954180a6ef372d5d0b6ab" style="width: 100.0%; height: 100.0%;"><b>Boztepe / Gölçayırı (Skylolimne) — Trabzon</b></div>`)[0];
+            popup_9f073be08a323c446a9d6a82e6da6114.setContent(html_01493b09806954180a6ef372d5d0b6ab);
+        
+
+        marker_3304c67afb88e8fc18aacc710656cdc1.bindPopup(popup_9f073be08a323c446a9d6a82e6da6114)
+        ;
+
+        
+    
+    
+            marker_3304c67afb88e8fc18aacc710656cdc1.bindTooltip(
+                `<div>
+                     Boztepe / Gölçayırı (Skylolimne) — Trabzon
+                 </div>`,
+                {"sticky": true}
+            );
+        
+</script>
+</html>
